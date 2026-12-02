@@ -1,0 +1,16 @@
+C:\Users\25301071\source\repos\Student info\Student info\bin\Debug\net9.0-windows\Student info.exe
+C:\Users\25301071\source\repos\Student info\Student info\bin\Debug\net9.0-windows\Student info.deps.json
+C:\Users\25301071\source\repos\Student info\Student info\bin\Debug\net9.0-windows\Student info.runtimeconfig.json
+C:\Users\25301071\source\repos\Student info\Student info\bin\Debug\net9.0-windows\Student info.dll
+C:\Users\25301071\source\repos\Student info\Student info\bin\Debug\net9.0-windows\Student info.pdb
+C:\Users\25301071\source\repos\Student info\Student info\obj\Debug\net9.0-windows\Student_info.Form1.resources
+C:\Users\25301071\source\repos\Student info\Student info\obj\Debug\net9.0-windows\Student info.csproj.GenerateResource.cache
+C:\Users\25301071\source\repos\Student info\Student info\obj\Debug\net9.0-windows\Student info.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\25301071\source\repos\Student info\Student info\obj\Debug\net9.0-windows\Student info.AssemblyInfoInputs.cache
+C:\Users\25301071\source\repos\Student info\Student info\obj\Debug\net9.0-windows\Student info.AssemblyInfo.cs
+C:\Users\25301071\source\repos\Student info\Student info\obj\Debug\net9.0-windows\Student info.csproj.CoreCompileInputs.cache
+C:\Users\25301071\source\repos\Student info\Student info\obj\Debug\net9.0-windows\Student info.dll
+C:\Users\25301071\source\repos\Student info\Student info\obj\Debug\net9.0-windows\refint\Student info.dll
+C:\Users\25301071\source\repos\Student info\Student info\obj\Debug\net9.0-windows\Student info.pdb
+C:\Users\25301071\source\repos\Student info\Student info\obj\Debug\net9.0-windows\Student info.genruntimeconfig.cache
+C:\Users\25301071\source\repos\Student info\Student info\obj\Debug\net9.0-windows\ref\Student info.dll
