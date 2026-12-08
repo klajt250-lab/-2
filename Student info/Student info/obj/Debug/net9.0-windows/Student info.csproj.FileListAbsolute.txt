@@ -14,3 +14,4 @@ C:\Users\25301071\source\repos\Student info\Student info\obj\Debug\net9.0-window
 C:\Users\25301071\source\repos\Student info\Student info\obj\Debug\net9.0-windows\Student info.pdb
 C:\Users\25301071\source\repos\Student info\Student info\obj\Debug\net9.0-windows\Student info.genruntimeconfig.cache
 C:\Users\25301071\source\repos\Student info\Student info\obj\Debug\net9.0-windows\ref\Student info.dll
+C:\Users\25301071\source\repos\Student info\Student info\obj\Debug\net9.0-windows\Student info.csproj.AssemblyReference.cache
